@@ -2,7 +2,7 @@
 
 A browser based mini ERP demo that connects **Purchase, Inventory, Sales and Reports** in one system, with **batch and expiry tracking** for natural products.
 
-**Live demo:** https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/
+**Live demo:** https://veeru-21.github.io/mini-erp-inventory-system/
 
 ## What is ERP?
 
